@@ -3,6 +3,7 @@
 One job: reconcile the living document with current authoritative curriculum data.
 
 ## Inputs
+- Reference for recovered presentation decisions: [CHAT_CONTEXT.md](CHAT_CONTEXT.md).
 - Working: `contenido.tex`, `main.tex`, and existing local diffs.
 - Reference: `AGENTS.md`, `README.md`, `actualizar_recursos.py`, and
   `.vscode/settings.json` for the actual build/download behavior.
